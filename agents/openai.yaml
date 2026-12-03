@@ -1,4 +1,0 @@
-interface:
-  display_name: "水利 UI 与原型验收"
-  short_description: "核对双稿文字、内容逻辑与水利术语，输出含截图溯源及依据的 Excel 报告"
-  default_prompt: "使用 $water-ui-prototype-audit 对比 UI 出图与原型，核验文字、逻辑和水利术语，生成带截图证据的 Excel 报告。"
